@@ -1,0 +1,28 @@
+# Federal Pacific Breaker Panel Replacement San Francisco
+
+Single-page, SEO-optimized landing page targeting the keyword
+**"federal pacific breaker panel replacement san francisco"**.
+
+## Files
+- `index.html` – full page (HTML + CSS + JS in one file, no external images)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – lists the homepage URL
+- `README.md` – this file
+
+## Before publishing
+Replace `https://www.yourdomain.com/` with your real domain in:
+- `index.html` (canonical, og:url, JSON-LD `mainEntityOfPage`)
+- `robots.txt`
+- `sitemap.xml`
+
+## SEO notes
+- One `<h1>` containing the target keyword, then logical `<h2>` / `<h3>` structure.
+- Title tag, meta description, canonical, Open Graph tags.
+- Article and FAQPage JSON-LD structured data.
+- Images are inline SVG with descriptive `aria-label` text, so they load instantly and add no extra requests.
+- The "Go Here" anchor appears once, in the second paragraph of the article, and nowhere else.
+- No phone number and no call button.
+
+## Design
+Midnight navy and champagne gold, Cormorant Garamond + Outfit fonts, animated hero,
+scroll reveals, and an FAQ accordion. Animations respect `prefers-reduced-motion`.
